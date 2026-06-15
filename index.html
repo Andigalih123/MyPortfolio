@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Andi Galih — Data Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">×</button>
+  <button class="lb-nav lb-prev" onclick="lbNav(-1)">&#8249;</button>
+  <img id="lightbox-img" src="" alt="" />
+  <button class="lb-nav lb-next" onclick="lbNav(1)">&#8250;</button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="#hero" class="nav-avatar">
+      <img src="PhotoMe.jpg" alt="Andi Galih" />
+    </a>
+    <a class="nav-logo" href="#hero"> </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#pengalaman">Pengalaman</a></li>
+    <li><a href="#proyek">Proyek</a></li>
+    <li><a href="#pendidikan">Pendidikan</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#tentang"    onclick="closeMenu()">Tentang</a>
+  <a href="#skills"     onclick="closeMenu()">Skills</a>
+  <a href="#pengalaman" onclick="closeMenu()">Pengalaman</a>
+  <a href="#proyek"     onclick="closeMenu()">Proyek</a>
+  <a href="#pendidikan" onclick="closeMenu()">Pendidikan</a>
+  <a href="#kontak"     onclick="closeMenu()">Kontak</a>
+</div>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="hero-text">
+    <p class="hero-label">Fresh Graduate · Teknik Informatika · Data Enthusiast</p>
+    <h1 class="hero-name">Muhamad <em>Andi</em><br>Galih</h1>
+    <p class="hero-tagline">Saya suka mengolah data mentah — jadi insight yang bisa dipakai untuk ambil keputusan.</p>
+    <div class="hero-ctas">
+      <a href="#kontak" class="hero-cta">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Mari Berkolaborasi
+      </a>
+      <a href="https://www.linkedin.com/in/muhamad-andi-galih" target="_blank" class="hero-cta outline">LinkedIn ↗</a>
+    </div>
+    <div class="data-ticker">
+      <div class="ticker-item"><div class="ticker-num">3.73</div><div class="ticker-label">IPK</div></div>
+      <div class="ticker-item"><div class="ticker-num">2+</div><div class="ticker-label">Pengalaman Magang</div></div>
+      <div class="ticker-item"><div class="ticker-num">5</div><div class="ticker-label">Proyek Analitik</div></div>
+      <div class="ticker-item"><div class="ticker-num">3</div><div class="ticker-label">Sertifikasi</div></div>
+    </div>
+  </div>
+ 
+</div>
+
+<hr class="divider">
+
+<!-- TENTANG -->
+<section id="tentang" class="reveal">
+  <p class="section-eyebrow">01 — Tentang Saya</p>
+  <h2 class="section-title">Mengolah data menjadi insight<br>Melalui visualisasi dashboard.</h2>
+  <div class="about-grid">
+    <div class="about-body">
+      <p>Halo! Saya Andi, fresh graduate Teknik Informatika dari STT Terpadu Nurul Fikri dengan IPK 3.73. Saya punya ketertarikan mendalam di dunia data — mulai dari membersihkan dan mengolah dataset, membangun dashboard KPI, hingga menghasilkan insight yang berdampak pada keputusan bisnis.</p>
+      <p>Saya telah mempraktikkan passion ini secara langsung melalui magang saat kuliah dan setelah kuliah ketika mengikuti program maganghub dari kemnaker, mulai dari data support di startup hingga mengembangkan dashboard Power BI untuk monitoring operasional perusahaan logistik.</p>
+      <p>Saat ini saya terbuka untuk peluang sebagai Data Analyst, Data Entry, Admin Data atau peran serupa yang memungkinkan saya tumbuh dan berkontribusi lebih jauh.</p>
+    </div>
+    <div class="about-card">
+      <h4>Tertarik Pada</h4>
+      <ul>
+        <li><span class="dot"></span>Data Analysis &amp; Visualisasi Dashboard</li>
+        <li><span class="dot"></span>Data Admin &amp; Entry</li>
+        <li><span class="dot"></span>Data Cleaning &amp; Processing</li>
+        <li><span class="dot"></span>SQL Database &amp; Python </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+  <p class="section-eyebrow">02 — Skills</p>
+  <h2 class="section-title">Tools yang gunakan untuk<br> mengolah dan memvisualisasi data.</h2>
+  <div class="skills-grid">
+
+    <!-- Python -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 128 128" width="40" height="40">
+          <linearGradient id="pyA" x1="70.252" y1="1237.476" x2="170.659" y2="1151.089" gradientUnits="userSpaceOnUse" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+            <stop offset="0" stop-color="#5A9FD4"/><stop offset="1" stop-color="#306998"/>
+          </linearGradient>
+          <linearGradient id="pyB" x1="209.474" y1="1098.811" x2="173.62" y2="1149.537" gradientUnits="userSpaceOnUse" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+            <stop offset="0" stop-color="#FFD43B"/><stop offset="1" stop-color="#FFE873"/>
+          </linearGradient>
+          <path fill="url(#pyA)" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"/>
+          <path fill="url(#pyB)" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"/>
+        </svg>
+      </div>
+      <div class="skill-name">Python</div>
+      <div class="skill-desc">Mengolah, membersihkan, dan menganalisis data menggunakan Pandas & NumPy</div>
+    </div>
+
+    <!-- SQL -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 128 128" width="40" height="40">
+          <path fill="#00758F" d="M116.948 97.807c-6.863-.187-12.104.452-16.585 2.341-1.273.537-3.305.552-3.513 2.147.7.733.809 1.829 1.366 2.731 1.07 1.73 2.876 4.052 4.488 5.268 1.762 1.33 3.577 2.751 5.465 3.902 3.358 2.047 7.107 3.217 10.34 5.268 1.906 1.21 3.799 2.733 5.658 4.094.92.67 1.537 1.724 2.732 2.147v-.204c-.627-.796-.79-1.896-1.366-2.731l-2.537-2.537c-2.48-3.291-5.635-6.18-8.976-8.562-2.668-1.916-8.642-4.504-9.755-7.613l-.205-.204c1.892-.214 4.108-.898 5.873-1.341 2.941-.786 5.578-.583 8.608-1.366l4.093-1.161v-.819c-1.531-1.571-2.624-3.651-4.289-5.072-4.368-3.72-9.138-7.437-14.015-10.537-2.724-1.718-6.093-2.832-8.976-4.288-.973-.491-2.68-.746-3.293-1.567-.949-1.187-.147-5.428-.394-7.222-.549-3.997-1.009-8.622-2.732-11.494-4.273-7.093-8.728-11.585-15.755-15.757-1.489-.863-3.299-1.202-5.268-1.567l-3.09-.204c-.627-.271-1.275-1.063-1.829-1.365-2.29-1.43-8.177-4.549-9.878-.608-.603 1.387.907 2.75 1.438 3.464.717.96 1.46 1.766 2.024 2.88.38.754.5 1.517.816 2.342.797 2.07 1.576 4.37 2.634 6.291.527.959 1.109 1.978 1.756 2.829.387.518 1.054.749 1.182 1.567-1.065 1.489-1.125 3.804-1.72 5.674-2.685 8.484-.167 19.013 4.289 25.221.459.638 1.547 2.01 3.048 1.485.52-1.287-.271-5.956 1.001-8.05.394-.666 1.471-2.617 2.269-3.293l.415.819c.392.744 1.198 1.559 1.438 2.269.71 2.11 1.382 4.221 2.073 6.34 1.063 3.343 2.102 6.806 3.658 9.878 1.574 3.115 3.503 6.295 5.674 8.976 1.196 1.489 3.392 2.157 4.899 3.293.826.621 1.56 1.754 2.634 2.122.655.225 1.285.42 1.976.618h.819c.479-.167 1.08-.16 1.462-.41.65-.414 1.11-.982 1.756-1.415 2.069-1.374 4.214-2.823 6.291-4.289 1.046-.74 2.114-1.476 3.069-2.244l.614-.614c-.38-.038-.751-.076-.818-.205-.685-1.386.29-3.42.614-4.695.53-2.027.982-4.12 1.406-6.223.21-.995.306-2.003.614-2.927.301-.903 1.003-1.727 1.212-2.634.23-1.001.053-2.065.41-3.045.373-1.021 1.006-2.005 1.406-2.951.398-.941.647-1.986 1.211-2.83.286-.428.742-.61 1.001-1.001.205-.311.248-.693.41-1.001.44-.839.91-1.648 1.366-2.439.209-.369.384-.731.614-1.085.122-.189.471-.256.614-.41-.044-.031-.069-.078-.102-.102-.189.005-.197-.065-.41.103.034.234.068.468.103.716.168.128.168.128 0 .41-.151.126-3.35 5.107-3.35 5.107-.286.415-1.022 1.026-1.047 1.568-.034.728.607 1.402.921 2.073.508 1.08.86 2.174 1.366 3.293.506 1.119 1.095 2.26 1.566 3.395.468 1.125.745 2.304 1.212 3.395.46 1.079 1.092 2.134 1.567 3.191.483 1.079.87 2.19 1.363 3.27.47 1.044 1.047 2.056 1.523 3.099.477 1.047.874 2.14 1.313 3.187v.204c-.43.163-.815.389-1.262.522-1.419.42-3.028.453-4.39.922-2.614.893-5.065 2.215-7.429 3.6-1.168.69-2.363 1.395-3.498 2.171-.432.296-.893.657-1.362.921h2.024c1.025-.409 2.139-.597 3.19-.922 2.618-.806 5.318-1.37 7.96-2.073 2.613-.696 5.181-1.496 7.839-2.122.918-.211 1.917-.296 2.879-.41.48-.058 1.008-.168 1.469.057.408.2.684.742.921 1.102.613.937 1.274 1.849 1.874 2.8.609.965 1.175 1.959 1.775 2.927 1.237 1.965 2.526 4.014 3.861 5.979.312.454.65.93 1.003 1.362.194.237.419.453.614.684v-.204c-.375-.568-.719-1.155-1.053-1.743-3.013-5.361-6.017-10.715-8.96-16.044-.444-.809-.924-1.703-1.362-2.634-.216-.464-.337-.978-.614-1.362-.387-.542-1.004-.841-1.464-1.362.384.12.751.273 1.112.41.88.339 1.698.724 2.562 1.106 2.218.987 4.527 1.927 6.75 2.912 1.097.488 2.203.955 3.293 1.421v-.204z"/>
+          <path fill="#00758F" d="M18.308 87.312c-1.139.023-1.955.128-2.83.41-.407.133-.935.133-1.18.41.109.125.119.301.205.41.402.536.979 1.059 1.44 1.567.64.701 1.247 1.445 1.976 2.024l1.567 1.567.616.615c-.245-.603-.607-1.143-.921-1.722-.314-.57-.636-1.126-.921-1.722-.28-.59-.51-1.197-.819-1.772-.177-.328-.52-.543-.614-.922.432.064.866.117 1.282.205.818.17 1.602.412 2.439.615.834.202 1.706.37 2.537.614l1.977.615.819.204c-.256-.264-.494-.547-.765-.82-.6-.606-1.23-1.246-1.874-1.818-.654-.582-1.358-1.11-2.024-1.66-.325-.264-.64-.543-.921-.82z"/>
+        </svg>
+      </div>
+      <div class="skill-name">SQL</div>
+      <div class="skill-desc">Menarik dan mengolah data dari database untuk kebutuhan analisis</div>
+    </div>
+
+    <!-- Power BI -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <rect width="48" height="48" rx="4" fill="#F3F3F3"/>
+          <rect x="8"  y="28" width="8"  height="14" rx="2" fill="#F2C811"/>
+          <rect x="20" y="20" width="8"  height="22" rx="2" fill="#F2C811"/>
+          <rect x="32" y="10" width="8"  height="32" rx="2" fill="#F2C811"/>
+          <rect x="8"  y="28" width="8"  height="14" rx="2" fill="#D4A800" opacity=".35"/>
+          <rect x="20" y="20" width="8"  height="22" rx="2" fill="#D4A800" opacity=".2"/>
+        </svg>
+      </div>
+      <div class="skill-name">Power BI</div>
+      <div class="skill-desc">Membuat dashboard interaktif untuk monitoring performa dan KPI</div>
+    </div>
+
+    <!-- Tableau -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 55 55" width="40" height="40">
+          <g stroke-linecap="round" stroke-width="5" fill="none">
+            <line x1="27.5" y1="2"   x2="27.5" y2="53"  stroke="#4E79A7"/>
+            <line x1="2"   y1="27.5" x2="53"   y2="27.5" stroke="#4E79A7"/>
+            <line x1="7"   y1="7"    x2="48"   y2="48"   stroke="#F28E2B"/>
+            <line x1="48"  y1="7"    x2="7"    y2="48"   stroke="#F28E2B"/>
+            <line x1="2"   y1="15"   x2="53"   y2="15"   stroke="#59A14F"/>
+            <line x1="2"   y1="40"   x2="53"   y2="40"   stroke="#59A14F"/>
+            <line x1="15"  y1="2"    x2="15"   y2="53"   stroke="#E15759"/>
+            <line x1="40"  y1="2"    x2="40"   y2="53"   stroke="#E15759"/>
+          </g>
+          <circle cx="27.5" cy="2"    r="3.5" fill="#4E79A7"/>
+          <circle cx="27.5" cy="53"   r="3.5" fill="#4E79A7"/>
+          <circle cx="2"    cy="27.5" r="3.5" fill="#4E79A7"/>
+          <circle cx="53"   cy="27.5" r="3.5" fill="#4E79A7"/>
+        </svg>
+      </div>
+      <div class="skill-name">Tableau</div>
+      <div class="skill-desc">Visualisasi data untuk eksplorasi dan penyampaian insight</div>
+    </div>
+
+    <!-- Microsoft Excel -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <rect width="48" height="48" rx="6" fill="#217346"/>
+          <path fill="#fff" opacity=".12" d="M0 6a6 6 0 016-6h24v48H6a6 6 0 01-6-6V6z"/>
+          <path fill="#fff" d="M27 8h13v4H27zM27 18h13v4H27zM27 28h13v4H27zM27 38h13v4H27z"/>
+          <path fill="#fff" d="M8 9h13l3.5 7L28 9h5.5L25 24l7 15h-5.5l-4-8.5L18.5 39H13l7-15z"/>
+        </svg>
+      </div>
+      <div class="skill-name">Excel Lanjutan</div>
+      <div class="skill-desc">Mengolah data dengan Pivot Table, VLOOKUP, dan fungsi analisis lainnya</div>
+    </div>
+
+    <!-- Looker Studio -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <circle cx="24" cy="24" r="22" fill="#4285F4"/>
+          <circle cx="24" cy="24" r="15" fill="#fff"/>
+          <circle cx="24" cy="24" r="9"  fill="#4285F4"/>
+          <circle cx="24" cy="24" r="4"  fill="#fff"/>
+          <path fill="#EA4335" d="M24 2a22 22 0 0115.56 6.44L35 13a15 15 0 00-11-4.6V2z"/>
+          <path fill="#FBBC05" d="M46 24a22 22 0 01-6.44 15.56L35 35a15 15 0 004.6-11H46z"/>
+          <path fill="#34A853" d="M24 46a22 22 0 01-15.56-6.44L13 35a15 15 0 0011 4.6V46z"/>
+        </svg>
+      </div>
+      <div class="skill-name">Looker Studio</div>
+      <div class="skill-desc">Dashboard berbasis cloud terintegrasi Google Workspace</div>
+    </div>
+
+    <!-- Pentaho Data Integration -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <rect width="48" height="48" rx="6" fill="#1A3B5C"/>
+          <!-- gear left -->
+          <g transform="translate(10,14)">
+            <circle cx="7" cy="7" r="4" fill="none" stroke="#00AEEF" stroke-width="2"/>
+            <circle cx="7" cy="7" r="1.5" fill="#00AEEF"/>
+            <line x1="7" y1="0"  x2="7"  y2="3"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="7" y1="11" x2="7"  y2="14" stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="0" y1="7"  x2="3"  y2="7"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="11" y1="7" x2="14" y2="7"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <!-- arrow -->
+          <path d="M22 24h8" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M27 20.5l3.5 3.5-3.5 3.5" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- gear right -->
+          <g transform="translate(31,14)">
+            <circle cx="7" cy="7" r="4" fill="none" stroke="#00AEEF" stroke-width="2"/>
+            <circle cx="7" cy="7" r="1.5" fill="#00AEEF"/>
+            <line x1="7" y1="0"  x2="7"  y2="3"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="7" y1="11" x2="7"  y2="14" stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="0" y1="7"  x2="3"  y2="7"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="11" y1="7" x2="14" y2="7"  stroke="#00AEEF" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <!-- label -->
+          <text x="24" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="7" fill="#00AEEF" letter-spacing="1">PENTAHO</text>
+        </svg>
+      </div>
+      <div class="skill-name">Pentaho PDI</div>
+      <div class="skill-desc">ETL pipeline, transformasi data, dan integrasi sumber data majemuk</div>
+    </div>
+
+    <!-- Google Dataprep -->
+    <div class="skill-cell">
+      <div class="skill-icon">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <rect width="48" height="48" rx="6" fill="#F8F9FA"/>
+          <!-- G shape -->
+          <path fill="#4285F4" d="M24 11a13 13 0 100 26 13 13 0 000-26zm0 23a10 10 0 110-20 10 10 0 010 20z"/>
+          <path fill="#4285F4" d="M24 22h7v3h-7z"/>
+          <!-- wand / star accent -->
+          <path fill="#EA4335" d="M36 8l1.2 2.8 2.8 1.2-2.8 1.2L36 16l-1.2-3L32 12l2.8-1.2z"/>
+          <path fill="#FBBC05" d="M38 20l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z"/>
+          <!-- funnel icon inside -->
+          <path fill="#34A853" d="M19 17h10l-4 5v5l-2 1v-6z" opacity=".7"/>
+        </svg>
+      </div>
+      <div class="skill-name">Google Dataprep</div>
+      <div class="skill-desc">Pembersihan dan persiapan data visual berbasis Google Cloud</div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PENGALAMAN -->
+<section id="pengalaman" class="reveal">
+  <p class="section-eyebrow">03 — Pengalaman Magang</p>
+  <h2 class="section-title">Menerapkan pembelajaran selama kuliah<br>dengan praktik nyata.</h2>
+  <div class="exp-list">
+    <div class="exp-card">
+      <div class="exp-header">
+        <div>
+          <p class="project-tag">INTERNSHIP · Program Maganghub (Kemnaker)</p>
+          <h3 class="exp-role">Entry Data Processing</h3>
+          <p class="exp-company">PT Satria Antaran Prima · Logistik</p>
+        </div>
+        <span class="exp-period">Nov 2025 — Mei 2026</span>
+      </div>
+      <ul class="exp-points">
+        <li>Mengelola dan memelihara data barang menggunakan Microsoft Excel dan Google Spreadsheet.</li>
+        <li>Melakukan validasi dan pengolahan data operasional untuk memastikan konsistensi serta akurasi data.</li>
+        <li>Mengerjakan data cleaning dan data preparation untuk mendukung kebutuhan reporting dan analisis.</li>
+        <li>Mengembangkan dashboard KPI di Microsoft Power BI untuk monitoring kinerja dan pengambilan keputusan.</li>
+        <li>Membantu analisis data untuk memberikan insight kepada manajemen terhadap performa driver.</li>
+      </ul>
+    </div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div>
+          <p class="project-tag">Internship</p>
+          <h3 class="exp-role">Data Support</h3>
+          <p class="exp-company">PT Mitra Talenta Grup</p>
+        </div>
+        <span class="exp-period">Agu — Sep 2024</span>
+      </div>
+      <ul class="exp-points">
+        <li>Mendukung pengelolaan dan pemrosesan data bisnis untuk kebutuhan operasional dan analisis.</li>
+        <li>Melakukan ekstraksi, filtering, dan persiapan data untuk kebutuhan tim.</li>
+        <li>Menyusun dan menyimpan file data terstruktur menggunakan Google Spreadsheet dan Workspace.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PROYEK -->
+<section id="proyek" class="reveal">
+  <p class="section-eyebrow">04 — Proyek dan Praktik Kuliah</p>
+  <h2 class="section-title">Proyek dan Praktik yang<br>saya kerjakan selama kuliah.</h2>
+  <div class="projects-list">
+
+    <div class="project-card">
+      <p class="project-tag">Data Analysis · Python · Visualisasi</p>
+      <h3 class="project-name">Analisis Data Banjir Daerah DKI Jakarta</h3>
+      <p class="project-desc">Analisis data banjir DKI Jakarta periode 2017–2021 mencakup pola perubahan ketinggian air, durasi genangan, distribusi pengungsi, dan jumlah jiwa terdampak. Menggunakan heatmap korelasi untuk mengidentifikasi hubungan antara ketinggian air terdalam, lama genangan, dan jumlah pengungsi (korelasi 0.76).</p>
+      <div class="project-stack">
+        <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Data Analysis</span>
+      </div>
+      <div class="img-grid cols-3">
+        <div class="proj-img" onclick="openLb('proj_banjir_p1.jpg','banjir')"><img src="proj_banjir_p1.jpg" alt="Pola Ketinggian Air" loading="lazy"><div class="cap">Pola Ketinggian Air</div></div>
+        <div class="proj-img" onclick="openLb('proj_banjir_p2.jpg','banjir')"><img src="proj_banjir_p2.jpg" alt="Lamanya Genangan" loading="lazy"><div class="cap">Lamanya Genangan</div></div>
+        <div class="proj-img" onclick="openLb('proj_banjir_p3.jpg','banjir')"><img src="proj_banjir_p3.jpg" alt="Distribusi Pengungsi" loading="lazy"><div class="cap">Distribusi Pengungsi</div></div>
+        <div class="proj-img" onclick="openLb('proj_banjir_p4.jpg','banjir')"><img src="proj_banjir_p4.jpg" alt="Jiwa Terdampak" loading="lazy"><div class="cap">Jiwa Terdampak</div></div>
+        <div class="proj-img" onclick="openLb('proj_banjir_p5.jpg','banjir')"><img src="proj_banjir_p5.jpg" alt="Heatmap Korelasi" loading="lazy"><div class="cap">Heatmap Korelasi</div></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <p class="project-tag">Data Cleansing &amp; Processing · Dashboard Visualization · Data Analysis</p>
+      <h3 class="project-name">Dashboard Analisis Telekomunikasi &amp; Customer Churn</h3>
+      <p class="project-desc">Saya membuat dashboard menggunakan Tableau untuk menganalisis perilaku pelanggan perusahaan telekomunikasi — meliputi proporsi churn berdasarkan tenure dan alasan berhenti, tren biaya bulanan per kuartal (2016–2024), total pendapatan kumulatif, serta distribusi penggunaan layanan internet (DSL, Fiber Optic, Phone Service, Streaming).</p>
+      <div class="project-stack">
+        <span class="tag">Tableau</span><span class="tag">Customer Analysis</span><span class="tag">ETL</span><span class="tag">SQL Database</span><span class="tag">Pentaho Data Integration</span><span class="tag">Apache Spark &amp; Airflow</span>
+      </div>
+      <div class="img-grid cols-2">
+        <div class="proj-img" onclick="openLb('proj_telco_p1.jpg','telco')"><img src="proj_telco_p1.jpg" alt="Proporsi Churn" loading="lazy"><div class="cap">Proporsi Churn Pelanggan</div></div>
+        <div class="proj-img" onclick="openLb('proj_telco_p2.jpg','telco')"><img src="proj_telco_p2.jpg" alt="Tren Biaya Bulanan" loading="lazy"><div class="cap">Tren Biaya Bulanan</div></div>
+        <div class="proj-img" onclick="openLb('proj_telco_p3.jpg','telco')"><img src="proj_telco_p3.jpg" alt="Total Charges" loading="lazy"><div class="cap">Total Charges per Tahun</div></div>
+        <div class="proj-img" onclick="openLb('proj_telco_p4.jpg','telco')"><img src="proj_telco_p4.jpg" alt="Proporsi Layanan" loading="lazy"><div class="cap">Proporsi Penggunaan Layanan</div></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <p class="project-tag">Data Cleansing &amp; Processing · Dashboard Visualisasi · Data Analysis</p>
+      <h3 class="project-name">Pengembangan Data Pipeline untuk Analisis Pemain Sepak Bola</h3>
+      <p class="project-desc">Membangun data pipeline untuk mengolah dan menganalisis data pemain sepak bola dari 52 liga, 594 klub, dan 3.202 pemain. Dashboard mencakup dominasi kaki, distribusi posisi, top 10 klub berdasarkan rata-rata gaji, korelasi overall vs. wage, serta tabel statistik lengkap pemain.</p>
+      <div class="project-stack">
+        <span class="tag">Google Dataprep</span><span class="tag">Google BigQuery</span><span class="tag">Talend</span><span class="tag">Google Data Studio</span>
+      </div>
+      <div class="img-grid cols-2">
+        <div class="proj-img" onclick="openLb('proj_football_p1.jpg','football')"><img src="proj_football_p1.jpg" alt="Football Dashboard 1" loading="lazy"><div class="cap">Dashboard 1 — Football Insights</div></div>
+        <div class="proj-img" onclick="openLb('proj_football_p2.jpg','football')"><img src="proj_football_p2.jpg" alt="Football Dashboard 2" loading="lazy"><div class="cap">Dashboard 2 — Player Stats</div></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <p class="project-tag">Data Visualization · Tableau · E-Commerce</p>
+      <h3 class="project-name">Practice Dashboard E-Commerce</h3>
+      <p class="project-desc">Dua dashboard e-commerce komprehensif menganalisis traffic source pengguna, status pengiriman, demografi, distribusi negara, revenue per bulan, serta perbandingan pembelian berdasarkan gender dan kategori produk. Pasar terbesar: China (33.99%), USA (22.71%), dan Brasil (14.52%).</p>
+      <div class="project-stack">
+        <span class="tag">Tableau</span><span class="tag">E-Commerce Analytics</span><span class="tag">Google Spreadsheet</span><span class="tag">Dashboard Visualization</span>
+      </div>
+      <div class="img-grid cols-2">
+        <div class="proj-img" onclick="openLb('Dashboard1.png','ecomm')"><img src="Dashboard1.png" alt="Dashboard User Analytics" loading="lazy"><div class="cap">Dashboard 2 — User &amp; Traffic Analytics</div></div>
+        <div class="proj-img" onclick="openLb('Dashboard2.png','ecomm')"><img src="Dashboard2.png" alt="Dashboard Revenue Analytics" loading="lazy"><div class="cap">Dashboard 1 — Revenue Analytics</div></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <p class="project-tag">KPI Monitoring · Dashboard Visualization · Operasional Logistik</p>
+      <h3 class="project-name">Dashboard KPI Operasional Logistik</h3>
+      <p class="project-desc">Mengembangkan dashboard monitoring kinerja dan aktivitas driver operasional logistik di PT Satria Antaran Prima, menggunakan data harian dari sistem perusahaan untuk membantu pemantauan dan evaluasi kerja driver.</p>
+      <div class="project-stack">
+        <span class="tag">Power BI</span><span class="tag">KPI Driver Operasional</span><span class="tag">Data Cleaning</span><span class="tag">Microsoft Excel</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PENDIDIKAN -->
+<section id="pendidikan" class="reveal">
+  <p class="section-eyebrow">05 — Pendidikan &amp; Sertifikasi</p>
+  <h2 class="section-title">Perjalanan Saya dalam<br>belajar dan praktik nyata.</h2>
+  <div class="edu-timeline">
+    <div class="edu-item">
+      <p class="edu-period">2021 — 2025</p>
+      <h3 class="edu-degree">S1 Teknik Informatika</h3>
+      <p class="edu-school">STT Terpadu Nurul Fikri · IPK 3.73 / 4.00</p>
+      <p class="edu-detail">Berfokus pada analisis data dan pengembangan perangkat lunak sederhana, serta aktif mengerjakan proyek data dan mengikuti magang selama masa kuliah.</p>
+    </div>
+    <div class="edu-item">
+      <p class="edu-period">2018 — 2021</p>
+      <h3 class="edu-degree">SMA</h3>
+      <p class="edu-school">SMA Plus Cendikia Cikeas · Jurusan IPS</p>
+      <p class="edu-detail">Latar belakang pendidikan Ilmu Pengetahuan Sosial, lulus dengan baik.</p>
+    </div>
+  </div>
+  <h3 style="font-family:'DM Serif Display',serif;font-size:1.2rem;margin:2.5rem 0 1.1rem;">Sertifikasi Kompetensi</h3>
+  <div class="cert-list">
+    <div class="cert-item"><div class="cert-icon">🏆</div><div><div class="cert-name">Celerates Acceleration Program — Data Engineering</div><div class="cert-org">MSIB Kampus Merdeka · Februari 2024</div></div></div>
+    <div class="cert-item"><div class="cert-icon">🏆</div><div><div class="cert-name">Data Academy - Data Engineering</div><div class="cert-org">MSIB Kampus Merdeka · Agustus 2023</div></div></div>
+    <div class="cert-item"><div class="cert-icon">🏆</div><div><div class="cert-name">Microsoft Office Professional</div><div class="cert-org">Nf Computer · Januari 2022</div></div></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- KONTAK -->
+<section id="kontak" class="reveal">
+  <p class="section-eyebrow">06 — Kontak</p>
+  <div class="contact-wrap">
+    <div>
+      <h2 class="contact-heading">Punya peluang<br><em>menarik?</em></h2>
+      <p class="contact-sub">Saya terbuka untuk posisi Data Analyst, Data Admin &amp; Entry, atau kolaborasi data lainnya. Jangan ragu untuk menghubungi saya!</p>
+    </div>
+    <div class="contact-links">
+
+      <!-- Gmail -->
+      <a href="mailto:muhamadandigalih@gmail.com" class="contact-link contact-link--email">
+        <span class="cl-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+        muhamadandigalih@gmail.com
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/muhamad-andi-galih" class="contact-link contact-link--linkedin" target="_blank">
+        <span class="cl-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </span>
+        linkedin.com/in/muhamad-andi-galih
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/6285719995726" class="contact-link contact-link--whatsapp" target="_blank">
+        <span class="cl-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </span>
+        085719995726
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer><p>Muhamad Andi Galih · Pondok Aren, Tangerang Selatan · 2025</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
